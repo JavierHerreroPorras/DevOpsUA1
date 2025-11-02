@@ -1,6 +1,8 @@
 from utils import sumar, restar, multiplicar, dividir
 from data import numeros
 
+import utils.transport
+import utils.session
 def menu():
     print("=== Calculadora simple ===")
     print("1. Sumar")
